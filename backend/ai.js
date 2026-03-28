@@ -14,9 +14,10 @@ async function generateAIAnalysis(metrics) {
         Analyze these metrics: ${JSON.stringify(metrics)}
         Return ONLY a JSON object with:
         {
-          "insights": { "seo": "...", "messaging": "...", "ux": "..." },
+          "insights": { "seo": "...", "messaging": "...", "ux": "...", "content": "...", "cta": "..." },
           "recommendations": ["rec1", "rec2", "rec3"]
         }
+        insights should be clearly explaiendnations of the metrics, and recommendations should be actionable steps to improve the webpage based on the insights.
     `;
 
     try {
@@ -35,7 +36,9 @@ async function generateAIAnalysis(metrics) {
             insights: { 
                 seo: "Audit metrics captured successfully.", 
                 messaging: "Content length: " + metrics.wordCount + " words.", 
-                ux: "Images: " + metrics.images.total 
+                ux: "Images: " + metrics.images.total,
+                content: "Headings - H1: " + metrics.headings.h1 + ", H2: " + metrics.headings.h2 + ", H3: " + metrics.headings.h3,
+                cta: "CTA count: " + metrics.ctaCount
             },
             recommendations: ["Check API Key permissions in Google AI Studio."]
         };
