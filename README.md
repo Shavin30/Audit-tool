@@ -59,7 +59,14 @@ Key files:
 
 ## Setup Instructions
 
-### 1. Backend
+### 1. Clone the repository
+
+```
+git clone <your-repo-url>
+cd <your-repo-folder>
+```
+
+### 2. Backend
 
 ```
 cd backend
@@ -79,7 +86,7 @@ Run the backend:
 npm run start
 ```
 
-### 2. Frontend
+### 3. Frontend
 
 ```
 cd frontend
